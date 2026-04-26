@@ -1,0 +1,35 @@
+{
+  "name": "keishadai-creator-studio",
+  "productName": "KEISHADAI Creator Studio",
+  "version": "0.1.0",
+  "description": "KEISHADAI Creator Studio (KCS) — all-in-one manga, comic, and webtoon production app.",
+  "author": "Mounir Belahbib <info@shinystudio.xyz> (https://github.com/ShAInyXYZ)",
+  "license": "Apache-2.0",
+  "homepage": "https://shinystudio.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ShAInyXYZ/Keishadai"
+  },
+  "private": true,
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "unset ELECTRON_RUN_AS_NODE && vite",
+    "build": "vite build",
+    "start": "vite build && electron .",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "electron": "^35",
+    "typescript": "^5.7",
+    "vite": "^6",
+    "vite-plugin-electron": "^0.28",
+    "vite-plugin-electron-renderer": "^0.14"
+  },
+  "dependencies": {},
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "electron",
+      "esbuild"
+    ]
+  }
+}

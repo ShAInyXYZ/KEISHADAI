@@ -1,0 +1,73 @@
+/* ═══════════════════════════════════════
+   iOS 26 LIQUID GLASS — DESIGN TOKENS
+   KEISHADAI Creator Studio (KCS) — theme tokens
+   ═══════════════════════════════════════ */
+
+:root {
+  /* Glass */
+  --glass-bg: transparent;
+  --glass-bg-hover: rgba(255,255,255,0.06);
+  --glass-border: rgba(255,255,255,0.12);
+  --glass-border-hover: rgba(255,255,255,0.20);
+
+  /* Specular */
+  --specular: rgba(255,255,255,0.25);
+  --specular-strong: rgba(255,255,255,0.35);
+
+  /* Text */
+  --text-1: rgba(255,255,255,0.92);
+  --text-2: rgba(255,255,255,0.50);
+  --text-3: rgba(255,255,255,0.28);
+
+  /* Accent */
+  --accent: #4ea8ff;
+  --accent-hover: #6bb8ff;
+  --accent-dim: rgba(78,168,255,0.25);
+
+  /* Shadows */
+  --depth-shadow: rgba(0,0,0,0.20);
+
+  /* Scene */
+  --surface: #0a1628;
+  --canvas-bg: #0a1628;
+
+  /* Radii */
+  --r-panel: 0;
+  --r-card: 16px;
+  --r-pill: 100px;
+  --r-button: 12px;
+  --r-input: 12px;
+
+  /* Spacing */
+  --sidebar-width: 260px;
+  --properties-width: 280px;
+  --toolbar-height: 44px;
+  --tab-height: 32px;
+
+  /* Transitions */
+  --ease-glass: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --duration: 0.3s;
+
+  /* Page formats */
+  --page-white: #ffffff;
+  --page-shadow: rgba(0,0,0,0.3);
+  --frame-border: #000000;
+  --frame-gutter: 12;
+  --cut-line-color: #ff4466;
+  --cut-point-color: #ff4466;
+}
+
+[data-theme="light"] {
+  --glass-bg: rgba(255,255,255,0.45);
+  --glass-bg-hover: rgba(255,255,255,0.55);
+  --glass-border: rgba(255,255,255,0.50);
+  --glass-border-hover: rgba(255,255,255,0.65);
+  --specular: rgba(255,255,255,0.70);
+  --specular-strong: rgba(255,255,255,0.85);
+  --text-1: rgba(0,0,0,0.85);
+  --text-2: rgba(0,0,0,0.45);
+  --text-3: rgba(0,0,0,0.25);
+  --depth-shadow: rgba(0,0,0,0.08);
+  --surface: transparent;
+  --canvas-bg: #e8e8ee;
+}

@@ -1,0 +1,65 @@
+# ── Secrets ────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.local
+
+# ── Node ───────────────────────────────────────────────────
+node_modules/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Build output ───────────────────────────────────────────
+dist/
+dist-electron/
+*.tsbuildinfo
+.vite/
+
+# ── Python (ai/, any scripts) ──────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ── Models & weights (too large for git) ───────────────────
+model/*.gguf
+model/*.safetensors
+model/*.bin
+model/*.pt
+
+# ── Local ERNIE services (moved out of repo) ───────────────
+# Kept here in case someone re-clones the externals into this tree.
+ernie-image/
+ernie-local/
+hf_cache/
+
+# ── User-generated / runtime data ──────────────────────────
+downloads/
+*.session.json
+.checkpoints/
+
+# ── OS junk ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Editors ────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Claude / agent local state ─────────────────────────────
+.claude/settings.local.json
+.claude/*.local.*
+
+# ── Templates (large brand-bible JSON + storyboard PNGs; ship via release/LFS) ──
+templates/
